@@ -1,0 +1,8 @@
+_cache/
+notes/
+exhibitors.csv
+exhibitors.json
+__pycache__/
+*.pyc
+.venv/
+venv/
